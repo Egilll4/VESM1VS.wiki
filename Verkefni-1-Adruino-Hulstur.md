@@ -12,4 +12,10 @@ Verkferlið Notað var Tinkercad til þess að hanna kassan og koma honum úr t�
 
 **Myndir af 3d hönnunini:**
 
-![](https://imgur.com/g88IIm4)
+![](https://i.imgur.com/aUHNdQI.png)
+
+![](https://i.imgur.com/JMW9ZST.png)
+
+![](https://i.imgur.com/pXtTzN2.png)
+
+

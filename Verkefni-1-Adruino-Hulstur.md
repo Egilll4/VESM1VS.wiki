@@ -1,6 +1,6 @@
-**Tilgangur:** Tilgangurinn hönnunar er að verja viðkvæmu Arduino tölvuna frá umhverfinu, td. að hún skaðast ekki við föll og slíkt.
+**Tilgangur:** Tilgangurinn hönnunar er að verja Arduino tölvuna sem er mjög viðkvæm frá umhverfinu, td. að hún skaðast ekki við högg, vatn, rykk eða aðrar hættur.
 
-Helstu atriði og vandamál Til þess að allt virki eins og ég vil, þurfti ég að mæla tölvuna og bæta við smá lengd við hverja mælingu svo að allt passi saman vegna þess að 3D prentarinn er ekki það nákvæmur.
+Til þess að allt virki eins og ég vill, þurfti ég að mæla tölvuna og bæta við nokkrum millimetrum tið hönnunina svo að tölvan passi í boxið vegna þess að 3D prentarinn er ekki millimetra nákvæmur.
 
 Ég þurfti líka að leysa vandamál eins og:
 * Að koma tölvunni fyrir í kassanum

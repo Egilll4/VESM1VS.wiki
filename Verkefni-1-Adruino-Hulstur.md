@@ -1,14 +1,14 @@
 **Tilgangur:** Tilgangurinn hönnunar er að verja Arduino tölvuna sem er mjög viðkvæm frá umhverfinu, td. að hún skaðast ekki við högg, vatn, rykk eða aðrar hættur.
 
-Til þess að allt virki eins og ég vill, þurfti ég að mæla tölvuna og bæta við nokkrum millimetrum tið hönnunina svo að tölvan passi í boxið vegna þess að 3D prentarinn er ekki millimetra nákvæmur.
+Til þess að allt virki eins og ég vill, þurfti ég að mæla tölvuna og bæta við nokkrum millimetrum tið hönnunina svo að tölvan passi í hulstrið vegna þess að 3D prentarinn er ekki millimetra nákvæmur.
 
 Ég þurfti líka að leysa vandamál eins og:
-* Að koma tölvunni fyrir í kassanum
-* Að festa hana við kassann
-* Gera pláss fyrir öll tengin
-* Gera lok á kassan
+* Að koma tölvunni fyrir í hulstrinu
+* Að festa tölvuna við hulstrið
+* Búa til pláss fyrir öll tengin
+* Búa til lok á hulstrið
 
-Verkferlið Notað var Tinkercad til þess að hanna kassan og koma honum úr tölvuskjánum yfir í hendurnar okkar. 
+Verkferlið Notað var Tinkercad til þess að hanna hulstrið og koma því úr tölvuskjánum yfir í 3D prentaran og svo hendurnar okkar. 
 
 **Myndir af 3d hönnunini:**
 

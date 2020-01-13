@@ -18,4 +18,4 @@ Verkferlið Notað var Tinkercad til þess að hanna hulstrið og koma því úr
 
 ![](https://i.imgur.com/pXtTzN2.png)
 
-
+![](https://i.imgur.com/1xcJdB4.png)

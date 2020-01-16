@@ -9,7 +9,6 @@ Til þess að allt virki eins og ég vill, þurfti ég að mæla tölvuna og bæ
 * Búa til lok á hulstrið
 
 Verkferlið Notað var Tinkercad til þess að hanna hulstrið og koma því úr tölvuskjánum yfir í 3D prentaran og svo hendurnar okkar. 
-
 **Myndir af 3d hönnunini:**
 
 ![](https://i.imgur.com/aUHNdQI.png)
@@ -19,3 +18,5 @@ Verkferlið Notað var Tinkercad til þess að hanna hulstrið og koma því úr
 ![](https://i.imgur.com/pXtTzN2.png)
 
 ![](https://i.imgur.com/1xcJdB4.png)
+
+[Link á 3D hulstrið](https://www.tinkercad.com/things/fRNKthvEbPQ-arduino-hulstur/edit)

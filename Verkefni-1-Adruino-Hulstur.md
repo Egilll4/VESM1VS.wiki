@@ -19,4 +19,6 @@ Verkferlið Notað var Tinkercad til þess að hanna hulstrið og koma því úr
 
 ![](https://i.imgur.com/1xcJdB4.png)
 
+![](https://drive.google.com/open?id=1JyiZkH1xzvEZ6iccH-uoJfVTTJlOvmIg)
+
 [Link á 3D hulstrið](https://www.tinkercad.com/things/fRNKthvEbPQ-arduino-hulstur/edit)

@@ -8,7 +8,7 @@
 ![](https://i.imgur.com/oDuw0XZ.png)
 Þetta er loka hönnun.
 # Kassi fyrir Arduino og brauðbretti
-Ég náði í extention á inkscape.org sem heitir Lasercut tabbed box til að setja upp boxið snöggt. Ég mældi hversu mikið pláss þyrfti að vera í kassanum, 17x12x5cm. Svo seti ég logoið mitt á kassan.
+Ég náði í extention á inkscape.org sem heitir tabbed box maker til að setja upp boxið snöggt. Ég mældi hversu mikið pláss þyrfti að vera í kassanum, 17x12x5cm. Svo setti ég logoið mitt á kassann.
 
-![](https://i.imgur.com/UQ69yhT.png)
+![](https://i.imgur.com/pcJH1yJ.png)
 <br>Svona lítur þetta út í inkscape.
